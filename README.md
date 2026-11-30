@@ -1,0 +1,7 @@
+# Grid v1.0.0
+
+A local-first iPhone arcade PWA with tic-tac-toe. Upload all files at the root of a GitHub repository, enable Pages from the main branch / root in Settings > Pages, then open the published HTTPS URL in Safari. Use Share > Add to Home Screen. Open once online and allow the offline cache to finish. Test airplane mode before relying on offline play.
+
+Two default profiles are editable in Settings; additional profiles and guests are supported. Computer games use five adaptive levels, starting at level 2; difficulty changes after each block of four completed computer games. Local matches do not affect difficulty. X and O alternate starting each completed round. Local matches are shared between the two participating profiles, retaining their original X/O assignment when resumed. Session scores reset when the app process reloads. Guest matches count toward the registered player's local record. Sound and supported vibration are optional; iOS may not support vibration.
+
+Export a JSON backup from Settings before changing hosting URL, clearing browser data, or updating. Backups are unencrypted and include all profiles, saved rounds and lifetime statistics. Restore replaces existing data after confirmation. Data is local to this browser/app installation, not synchronized. Keep the same Pages URL for updates. Service worker updates activate after old app windows close; increment the cache version for each release. No external dependencies. Engine is separate from UI; future games will need additional UI and persistence integration.
