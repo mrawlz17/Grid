@@ -1,4 +1,4 @@
-# Grid v1.0.1
+# Grid v1.1.0
 
 A local-first iPhone arcade PWA with tic-tac-toe. Upload all files at the root of a GitHub repository, enable Pages from the main branch / root in Settings > Pages, then open the published HTTPS URL in Safari. Use Share > Add to Home Screen. Open once online and allow the offline cache to finish. Test airplane mode before relying on offline play.
 
@@ -7,3 +7,8 @@ Two default profiles are editable in Settings; additional profiles and guests ar
 Export a JSON backup from Settings before changing hosting URL, clearing browser data, or updating. Backups are unencrypted and include all profiles, saved rounds and lifetime statistics. Restore replaces existing data after confirmation. Data is local to this browser/app installation, not synchronized. Keep the same Pages URL for updates. Service worker updates activate after old app windows close; increment the cache version for each release. No external dependencies. Engine is separate from UI; future games will need additional UI and persistence integration.
 
 Settings > App updates checks version.json directly online. Force Refresh downloads application assets without clearing localStorage; session scores reset. For the first upgrade from v1.0.0, close all Grid windows and reopen online (the old version has no refresh button). Future releases must increment VERSION in app.js, version.json and CACHE in sw.js together. Upload all files, including version.json.
+
+Version 1.1.0 checks for updates on launch without automatically reloading. Force Refresh waits for the selected service worker to activate and control the page before reloading. A failed check or refresh does not clear saved data.
+
+## 1.1.0 gameplay
+Choose a match format before starting a new game. Existing games resume; use Change match format to replace the current match. Best-of matches are first to a majority of wins; draws do not count toward that majority. Single rounds also count as matches when decisive. Streaks and match statistics start at this release because older aggregate records cannot reconstruct them. Existing round totals are retained. Adaptive engine unchanged. Back up before upgrading; physical iPhone testing is still required.
