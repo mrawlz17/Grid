@@ -57,3 +57,6 @@ Classic 4×4, swipe controls, one undo, endless play after 2048, per-profile pro
 
 ## 1.6.0 Air Hockey
 Upload all 17 files together. Export a backup first. Air Hockey supports local two-player and adaptive CPU, first to 5/7/10, direct paddle dragging, pause/resume, offline play and separate statistics. Physical multitouch and screen fit require device acceptance testing.
+
+## 1.6.1
+Air Hockey: half maximum puck speed, reduced paddle impulse, expanded grab radius, delayed and acceleration-limited CPU, level-one migration and new adaptive thresholds. Existing scores and statistics retained. Two-column game library. Export a backup before updating.
