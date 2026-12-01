@@ -36,3 +36,6 @@ Adds Connect Four (7 columns, 6 rows) with independent saved matches, statistics
 
 ## v1.2.1
 Connect Four board layout hotfix: explicitly use one outer grid row and six square slots per column. No gameplay or storage changes. Verify on iPhone after updating.
+
+## v1.3.0 — Snake
+Adds Classic, Endless and Relaxed Snake on a 24×24 board. Swipe on the board; tap Resume to begin. Five starting speeds, red food (+10), golden bonus (+50), independent profile/mode saves and lifetime/session statistics. Existing backups remain supported; new backups include Snake. Export a backup before upgrading. Upload all files in this release together. Settings layout is unchanged. Browser/device acceptance testing is recommended.
