@@ -21,3 +21,6 @@ Gameplay-first responsive layout, blue X and green O, spring mark placement, win
 
 ## v1.1.3
 Settings-only redesign: four dedicated sections, larger controls, back navigation and visible version. Gameplay engine and gameplay styling unchanged. Export a backup before updating. Device layout requires acceptance testing.
+
+## v1.1.4
+Home game selection visual refinement only. Existing game modes, match format controls and storage retained. CPU progress uses lifetime CPU wins and win percentage including draws.
