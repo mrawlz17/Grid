@@ -1,3 +1,9 @@
+# Grid v1.2.2
+
+Presentation refinements: Connect Four board margins, distance-based drop, pulsing win highlights, stacked game cards, statistics dropdown, simplified Settings.
+
+Export a backup before deployment. Upload all files to the repository root, wait for GitHub Pages, then use Settings > App updates > Force Refresh. Verify 1.2.2.
+
 # Grid v1.1.0
 
 A local-first iPhone arcade PWA with tic-tac-toe. Upload all files at the root of a GitHub repository, enable Pages from the main branch / root in Settings > Pages, then open the published HTTPS URL in Safari. Use Share > Add to Home Screen. Open once online and allow the offline cache to finish. Test airplane mode before relying on offline play.
