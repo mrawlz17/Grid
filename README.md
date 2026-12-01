@@ -24,3 +24,6 @@ Settings-only redesign: four dedicated sections, larger controls, back navigatio
 
 ## v1.1.4
 Home game selection visual refinement only. Existing game modes, match format controls and storage retained. CPU progress uses lifetime CPU wins and win percentage including draws.
+
+## v1.2.0
+Adds Connect Four (7 columns, 6 rows) with independent saved matches, statistics and adaptive difficulty. Choose a game on Home, then select opponent and match format. The original Tic-Tac-Toe engine is unchanged. Connect Four uses bounded iterative alpha-beta search and the same adaptive progression thresholds as Tic-Tac-Toe. Existing schema-1 backups load without Connect Four data; new backups include an additional cf namespace. Do not downgrade after playing Connect Four. Export a backup before updating. Upload all 11 files, including connect.js. Physical iPhone layout, service worker refresh and offline operation need device acceptance testing.
