@@ -1,5 +1,5 @@
-const VERSION='1.4.2', CACHE='grid-v'+VERSION;
-const FILES=['./','./index.html','./style.css','./engine.js','./connect.js','./snake.js','./snake-ui.js','./app.js','./manifest.json','./icon-192.png','./icon-512.png'];
+const VERSION='1.5.0', CACHE='grid-v'+VERSION;
+const FILES=['./','./index.html','./style.css','./engine.js','./connect.js','./snake.js','./snake-ui.js','./merge.js','./merge-ui.js','./app.js','./manifest.json','./icon-192.png','./icon-512.png'];
 async function refresh(){
  const responses=await Promise.all(FILES.map(async f=>{const r=await fetch(new Request(f,{cache:'reload'}));if(!r.ok)throw Error('Download failed');return [f,r]}));
  const app=responses.find(([f])=>f==='./app.js')[1];

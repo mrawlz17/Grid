@@ -51,3 +51,6 @@ New games use 20×20; existing 24×24 saves remain playable at their original si
 
 ## v1.4.2
 Single animation clock, retained SVG segment nodes, subtle checkerboard, rounded segments and revised pointer input. Existing storage and game rules unchanged. Export a backup before updating.
+
+## v1.5.0 — 2048
+Classic 4×4, swipe controls, one undo, endless play after 2048, per-profile progress and statistics. Existing storage key and schema retained; older backups remain supported. Upload all files together. Export a backup before updating. Statistics include the current game in lifetime totals; restarting finalizes its results. Session totals include games finalized during the session. Test on iPhone before accepting the release.
