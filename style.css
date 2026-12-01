@@ -21,3 +21,9 @@ select{display:block;width:100%;background:#292929;color:#eee;border:1px solid #
 
 /* v1.3.1 Snake-only layout */
 .screen-snakeplay{gap:8px;touch-action:none}.screen-snakeplay .snake-space{padding:10px 12px}.screen-snakeplay #snake-board{width:min(calc(100cqw - 24px),calc(100cqh - 20px),390px);max-width:100%;max-height:100%;overflow:hidden}.screen-snakeplay .snake-scores div{padding:5px 4px}.screen-snakeplay .snake-scores strong{font-size:22px}.screen-snakeplay #snake-status{font-size:13px;min-height:20px}.screen-snakeplay>h2{font-size:19px}.screen-snakeplay>button[data-act=snake-restart]{min-height:38px;padding:8px}.screen-snakeplay .row button{min-height:38px;padding:8px}.screen-snakeplay>p.muted{font-size:12px}
+
+/* PIXEL identity; no gameplay layout changes */
+.pixel-brand{font-weight:850;letter-spacing:.075em;font-size:clamp(22px,6vw,30px);white-space:nowrap}.pixel-x{color:#4285ff;background:linear-gradient(120deg,#4285ff 45%,#36d399 55%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}.screen-games .home-heading .pixel-tagline{color:#a1a1aa;font-size:11px;margin:0;line-height:1.2}
+
+/* PIXEL 1.4.1 Snake */
+.screen-snakeplay{gap:5px;touch-action:none}.screen-snakeplay .snake-space{padding:0}.screen-snakeplay #snake-board{width:min(100cqw,100cqh,560px);border-radius:12px;display:block}.screen-snakeplay .snake-scores{background:#22242a;border:1px solid #363840;border-radius:12px;gap:0;padding:3px}.screen-snakeplay .snake-scores div{background:transparent;border:0;box-shadow:none;padding:3px}.screen-snakeplay .snake-scores strong{font-size:21px}.screen-snakeplay #snake-score{color:#36d399}.screen-snakeplay .snake-bonus{animation:snake-pulse 1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes snake-pulse{50%{opacity:.55}}@media(prefers-reduced-motion:reduce){.screen-snakeplay .snake-bonus{animation:none}}

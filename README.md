@@ -1,3 +1,9 @@
+# PIXEL v1.4.1
+
+Brand-only update from Grid v1.3.1. Keep the existing GitHub Pages URL, manifest ID, storage key and cache prefix. Export a backup before uploading all 13 files and using Force Refresh. Existing Grid backups remain compatible. iOS may retain the previous Home Screen icon/name; do not remove the installed app without a verified backup. The launch background uses the charcoal manifest theme; iOS controls its native launch presentation.
+
+## Previous release history
+
 # Grid v1.2.2
 
 Presentation refinements: Connect Four board margins, distance-based drop, pulsing win highlights, stacked game cards, statistics dropdown, simplified Settings.
