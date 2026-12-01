@@ -13,5 +13,8 @@ Version 1.1.0 checks for updates on launch without automatically reloading. Forc
 ## 1.1.0 gameplay
 Choose a match format before starting a new game. Existing games resume; use Change match format to replace the current match. Best-of matches are first to a majority of wins; draws do not count toward that majority. Single rounds also count as matches when decisive. Streaks and match statistics start at this release because older aggregate records cannot reconstruct them. Existing round totals are retained. Adaptive engine unchanged. Back up before upgrading; physical iPhone testing is still required.
 
-## v1.1.1
+## v1.1.2
 Compact viewport layout, paged settings/statistics, blue and green accents, revised CPU timing and difficulty, match format selection now applies to saved games after confirmation. Sound and haptic controls removed; legacy preference fields remain for backup compatibility. Back up before deploying. Settings > App updates contains update controls. Physical iPhone viewport, offline and update transitions require acceptance testing.
+
+## v1.1.2
+Gameplay-first responsive layout, blue X and green O, spring mark placement, winning tile highlights without a line. CPU uses level-specific optimal-move probabilities and a rolling 12-round window, reset after a level change; three losses in the last four rounds can lower difficulty sooner. Existing storage key and profile levels retained. Older versions may reject backups containing more than three recent outcomes. Browser/iPhone layout and offline migration require device acceptance testing.

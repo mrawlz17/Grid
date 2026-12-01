@@ -1,4 +1,4 @@
-const VERSION='1.1.1', CACHE='grid-v'+VERSION;
+const VERSION='1.1.2', CACHE='grid-v'+VERSION;
 const FILES=['./','./index.html','./style.css','./engine.js','./app.js','./manifest.json','./icon-192.png','./icon-512.png'];
 async function refresh(){
  const responses=await Promise.all(FILES.map(async f=>{const r=await fetch(new Request(f,{cache:'reload'}));if(!r.ok)throw Error('Download failed');return [f,r]}));
