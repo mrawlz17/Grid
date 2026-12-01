@@ -39,3 +39,6 @@ Connect Four board layout hotfix: explicitly use one outer grid row and six squa
 
 ## v1.3.0 — Snake
 Adds Classic, Endless and Relaxed Snake on a 24×24 board. Swipe on the board; tap Resume to begin. Five starting speeds, red food (+10), golden bonus (+50), independent profile/mode saves and lifetime/session statistics. Existing backups remain supported; new backups include Snake. Export a backup before upgrading. Upload all files in this release together. Settings layout is unchanged. Browser/device acceptance testing is recommended.
+
+## v1.3.1 — Snake refinement
+New games use 20×20; existing 24×24 saves remain playable at their original size until restarted. All modes wrap around; Classic and Endless now share rules, but retain separate records. Endless is the default. Starting speeds are 2–6 cells/sec, acceleration +1 every 10 red foods, capped at 10; Relaxed remains fixed. Golden food every five red foods for 15 seconds of active play. Retro movement, two-turn swipe buffer and compact Snake-only layout. Historical scores retained across rule changes. Export a backup before upgrading. Physical iPhone and full browser acceptance testing remain necessary.
