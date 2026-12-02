@@ -63,3 +63,6 @@ Air Hockey: half maximum puck speed, reduced paddle impulse, expanded grab radiu
 
 ### v1.6.2
 Air Hockey full-half touch, bounded shot speeds, swept paddle and wall collisions, revised CPU and adaptive migration. Home unchanged.
+
+## v1.6.3
+Corner bumpers, deadlock recovery, revised paddle acceleration and CPU tuning; shared pause overlay across five games. Back up before updating. Device acceptance testing required.
