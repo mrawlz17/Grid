@@ -60,3 +60,6 @@ Upload all 17 files together. Export a backup first. Air Hockey supports local t
 
 ## 1.6.1
 Air Hockey: half maximum puck speed, reduced paddle impulse, expanded grab radius, delayed and acceleration-limited CPU, level-one migration and new adaptive thresholds. Existing scores and statistics retained. Two-column game library. Export a backup before updating.
+
+### v1.6.2
+Air Hockey full-half touch, bounded shot speeds, swept paddle and wall collisions, revised CPU and adaptive migration. Home unchanged.
